@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="陌陌 Soul 环境隔离"
+        android:hasCode="true">
+
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription"
+            android:value="仅陌陌/Soul进程的Root环境隔离；原生底层接口与LSPosed公开扩展。保留现有机型、ABI和运行兼容信息。" />
+        <meta-data android:name="xposedminversion" android:value="93" />
+    </application>
+</manifest>
